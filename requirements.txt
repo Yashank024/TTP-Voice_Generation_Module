@@ -1,0 +1,4 @@
+gtts>=2.5.0
+flask>=2.0.0
+gradio>=3.0.0
+numpy>=1.20.0
